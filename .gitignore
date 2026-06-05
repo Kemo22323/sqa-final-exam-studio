@@ -1,0 +1,19 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Netlify CLI / Node
+.netlify/
+node_modules/
+
+# Source study materials kept local (NOT deployed/published)
+lecture*/
+*.pptx
+*.ppt
+*.pdf
+*.docx
+*.doc
+*.jpg
+*.jpeg
